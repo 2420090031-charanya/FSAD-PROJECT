@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Peer Learning Matchmaker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Peer Learning Matchmaker</h1>
+  <p>Connect • Learn • Grow</p>
+</header>
+
+<section class="hero">
+  <h2>Find Your Learning Partner</h2>
+  <p>Match with peers who can teach you and learn from you</p>
+  <button onclick="showForm()">Get Started</button>
+</section>
+
+<section id="formSection" class="hidden">
+  <h2>Create Profile</h2>
+
+  <input id="name" placeholder="Your Name">
+  <input id="skillHave" placeholder="Skills You Have (Java, Python)">
+  <input id="skillWant" placeholder="Skills You Want">
+
+  <button onclick="addUser()">Submit</button>
+</section>
+
+<section>
+  <h2>Matched Users</h2>
+  <div id="matches"></div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
